@@ -1,4 +1,4 @@
-# Major-code
+# Dataset
 The dataset used in the project was taken from the Kaggle. 
 
 The dataset contains both real and fake audios with different voices. They were categorized and placed in their respective folders named "Real" and "Fake"
